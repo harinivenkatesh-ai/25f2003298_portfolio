@@ -1,0 +1,7 @@
+Python
+C
+Java
+Git
+GitHub
+HTML
+CSS

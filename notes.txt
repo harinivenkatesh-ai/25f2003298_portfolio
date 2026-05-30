@@ -1,0 +1,3 @@
+Learning Git and GitHub through hands-on practice.
+Understanding commits, branches, merges, and collaboration workflows.
+Building a portfolio website as part of the workshop.
